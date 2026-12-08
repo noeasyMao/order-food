@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#17352a" />
+  <meta name="description" content="食光里网上订餐管理系统，提供菜品浏览、在线订餐、订单管理与后台运营功能。" />
+  <title>食光里 · 网上订餐管理系统</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="stylesheet" href="./styles/base.css" />
+  <link rel="stylesheet" href="./styles/auth.css" />
+  <link rel="stylesheet" href="./styles/app.css" />
+  <link rel="stylesheet" href="./styles/admin.css" />
+</head>
+<body>
+  <a class="skip-link" href="#page-content">跳到主要内容</a>
+  <div id="app">
+    <div class="boot-screen">
+      <div class="boot-mark" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+      <p class="boot-brand">食光里</p>
+      <p class="boot-copy">正在为你温一壶茶…</p>
+    </div>
+  </div>
+  <div id="toast-root" class="toast-stack" aria-live="polite" aria-atomic="false"></div>
+  <div id="modal-root"></div>
+  <noscript>
+    <div class="noscript">请开启 JavaScript 后使用食光里网上订餐管理系统。</div>
+  </noscript>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

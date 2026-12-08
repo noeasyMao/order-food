@@ -1,0 +1,7 @@
+node_modules/
+data/
+public/uploads/
+*.log
+.DS_Store
+tools/
+public/assets/contact-sheet.jpg

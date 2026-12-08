@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9dfcd"/>
+      <stop offset="1" stop-color="#d6c5ac"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="292" r="150" fill="#f7f1e7" stroke="#b8503a" stroke-width="3"/>
+  <circle cx="400" cy="292" r="112" fill="none" stroke="#b8503a" stroke-opacity=".45" stroke-width="2"/>
+  <path d="M325 290c15 55 135 55 150 0" fill="none" stroke="#234236" stroke-width="9" stroke-linecap="round"/>
+  <path d="M368 250c20-18 44-18 64 0" fill="none" stroke="#234236" stroke-width="7" stroke-linecap="round" opacity=".7"/>
+  <path d="M520 170l16 50M540 164l10 55" stroke="#234236" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+  <text x="400" y="500" text-anchor="middle" font-family="serif" font-size="28" letter-spacing="8" fill="#6d5b49">食光里 · 每日鲜做</text>
+</svg>
